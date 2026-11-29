@@ -16,7 +16,7 @@ Get the latest version from the
 | macOS (Apple silicon) | `Elsehost-<version>-arm64.dmg` |
 | macOS (Intel) | `Elsehost-<version>-x64.dmg` |
 | Windows | `Elsehost-Setup-<version>-x64.exe` (or `-arm64.exe`) |
-| Linux | `Elsehost-<version>-x86_64.AppImage`, or the `.deb` package |
+| Linux | `Elsehost-<version>-x64.AppImage` (or `-arm64`), or the `.deb` package |
 
 Elsehost updates itself: new versions download in the background and install
 the next time you quit the app.
