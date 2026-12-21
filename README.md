@@ -33,4 +33,4 @@ the next time you quit the app.
 This repository only hosts Elsehost's signed installers and update files. The
 source code is private.
 
-Copyright © 2026 RocketByte. All rights reserved.
+Copyright © 2026 RotByte SRL. All rights reserved.
